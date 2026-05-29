@@ -1,13 +1,3 @@
-Great — here’s a **more professional, GitHub-ready version** of your README with:
-
-* ✅ Badges
-* ✅ API usage examples (curl + Postman style)
-* ✅ Project banner (text-based, you can later turn into image)
-* ✅ More “AI research / portfolio” look
-* ✅ Cleaner structure
-
----
-
 # 🦟 Dengue Prediction System
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
